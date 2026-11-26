@@ -167,7 +167,7 @@ function CheckoutContent({ params }: { params: Promise<{ orderNumber: string }> 
                   <p className="mt-1 text-xs text-slate-400">Player ID {order.player_id}{order.zone_id ? `· Zone ${order.zone_id}` : ''}</p>
                 </div>
                 <p className="shrink-0 text-right text-lg font-black text-cyan-200">
-                  {order.currency === 'USD' ? `$${Number(order.amount).toFixed(2)}` : `៛${Number(order.amount).toLocaleString()}`}
+                  {order.currency === 'IDR' ? `$${Number(order.amount).toFixed(2)}` : `៛${Number(order.amount).toLocaleString()}`}
                   <span className="mt-1 block text-[10px] font-bold uppercase tracking-widest text-slate-500">{order.currency}</span>
                 </p>
               </div>
